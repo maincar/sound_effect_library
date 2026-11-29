@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-11-28T23:07:15.076Z",
+  "generatedAt": "2026-11-29T23:30:39.879Z",
   "sounds": [
+    {
+      "videoId": "NCun3BJjZgc",
+      "slug": "NCun3BJjZgc",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】デュエルディスク起動音",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】デュエルディスク起動音"
+      },
+      "category": {
+        "key": "cat-e382b2e383",
+        "ja": "ゲーム",
+        "en": "ゲーム"
+      },
+      "url": "https://www.youtube.com/watch?v=NCun3BJjZgc",
+      "thumbnail": "https://i.ytimg.com/vi/NCun3BJjZgc/hqdefault.jpg",
+      "publishedAt": "2026-11-29T09:00:09Z"
+    },
     {
       "videoId": "Squf0yZmBVo",
       "slug": "Squf0yZmBVo",
