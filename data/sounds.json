@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-11-29T23:30:39.879Z",
+  "generatedAt": "2026-12-01T08:07:56.024Z",
   "sounds": [
+    {
+      "videoId": "TSXiHjmclkg",
+      "slug": "TSXiHjmclkg",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】ヒット音",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】ヒット音"
+      },
+      "category": {
+        "key": "cat-e688a6e997",
+        "ja": "戦闘",
+        "en": "戦闘"
+      },
+      "url": "https://www.youtube.com/watch?v=TSXiHjmclkg",
+      "thumbnail": "https://i.ytimg.com/vi/TSXiHjmclkg/hqdefault.jpg",
+      "publishedAt": "2026-11-30T09:00:15Z"
+    },
     {
       "videoId": "NCun3BJjZgc",
       "slug": "NCun3BJjZgc",
