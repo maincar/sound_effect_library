@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-01T08:07:56.024Z",
+  "generatedAt": "2026-12-02T14:43:06.306Z",
   "sounds": [
+    {
+      "videoId": "x_TdeWigYZI",
+      "slug": "x_TdeWigYZI",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】オルゴール",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】オルゴール"
+      },
+      "category": {
+        "key": "cat-e6a5bde599",
+        "ja": "楽器",
+        "en": "楽器"
+      },
+      "url": "https://www.youtube.com/watch?v=x_TdeWigYZI",
+      "thumbnail": "https://i.ytimg.com/vi/x_TdeWigYZI/hqdefault.jpg",
+      "publishedAt": "2026-12-02T09:00:08Z"
+    },
+    {
+      "videoId": "Q_JMl0jAdVg",
+      "slug": "Q_JMl0jAdVg",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】スカウター音",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】スカウター音"
+      },
+      "category": {
+        "key": "cat-e38395e382",
+        "ja": "ファンタジー",
+        "en": "ファンタジー"
+      },
+      "url": "https://www.youtube.com/watch?v=Q_JMl0jAdVg",
+      "thumbnail": "https://i.ytimg.com/vi/Q_JMl0jAdVg/hqdefault.jpg",
+      "publishedAt": "2026-12-01T09:00:36Z"
+    },
     {
       "videoId": "TSXiHjmclkg",
       "slug": "TSXiHjmclkg",
