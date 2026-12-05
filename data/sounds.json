@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-05T00:22:57.439Z",
+  "generatedAt": "2026-12-05T23:37:43.282Z",
   "sounds": [
+    {
+      "videoId": "xYA_bN2hg9c",
+      "slug": "xYA_bN2hg9c",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】メニューを開く",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】メニューを開く"
+      },
+      "category": {
+        "key": "cat-e382b2e383",
+        "ja": "ゲーム",
+        "en": "ゲーム"
+      },
+      "url": "https://www.youtube.com/watch?v=xYA_bN2hg9c",
+      "thumbnail": "https://i.ytimg.com/vi/xYA_bN2hg9c/hqdefault.jpg",
+      "publishedAt": "2026-12-05T09:00:20Z"
+    },
     {
       "videoId": "s4sujLKs5WM",
       "slug": "s4sujLKs5WM",
