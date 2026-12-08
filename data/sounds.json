@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-06T23:45:21.468Z",
+  "generatedAt": "2026-12-08T05:54:45.386Z",
   "sounds": [
+    {
+      "videoId": "4-pEG_5fADM",
+      "slug": "4-pEG_5fADM",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】爆発2",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】爆発2"
+      },
+      "category": {
+        "key": "cat-e688a6e997",
+        "ja": "戦闘",
+        "en": "戦闘"
+      },
+      "url": "https://www.youtube.com/watch?v=4-pEG_5fADM",
+      "thumbnail": "https://i.ytimg.com/vi/4-pEG_5fADM/hqdefault.jpg",
+      "publishedAt": "2026-12-07T09:00:20Z"
+    },
     {
       "videoId": "4E6Nl0QHvdQ",
       "slug": "4E6Nl0QHvdQ",
