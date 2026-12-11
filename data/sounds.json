@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-10T07:14:39.249Z",
+  "generatedAt": "2026-12-11T08:44:31.068Z",
   "sounds": [
+    {
+      "videoId": "0GPy4TVjbBA",
+      "slug": "0GPy4TVjbBA",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】ズーン",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】ズーン"
+      },
+      "category": {
+        "key": "cat-e4babae381",
+        "ja": "人の動作",
+        "en": "人の動作"
+      },
+      "url": "https://www.youtube.com/watch?v=0GPy4TVjbBA",
+      "thumbnail": "https://i.ytimg.com/vi/0GPy4TVjbBA/hqdefault.jpg",
+      "publishedAt": "2026-12-10T09:00:01Z"
+    },
     {
       "videoId": "ROBLtsK4TCg",
       "slug": "ROBLtsK4TCg",
