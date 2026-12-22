@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-21T23:55:19.977Z",
+  "generatedAt": "2026-12-22T22:38:19.790Z",
   "sounds": [
+    {
+      "videoId": "u9lN1q_fhpk",
+      "slug": "u9lN1q_fhpk",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】ハープのグリッサンド",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】ハープのグリッサンド"
+      },
+      "category": {
+        "key": "cat-e6a5bde599",
+        "ja": "楽器",
+        "en": "楽器"
+      },
+      "url": "https://www.youtube.com/watch?v=u9lN1q_fhpk",
+      "thumbnail": "https://i.ytimg.com/vi/u9lN1q_fhpk/hqdefault.jpg",
+      "publishedAt": "2026-12-22T09:00:03Z"
+    },
     {
       "videoId": "hHcjCPQqlFo",
       "slug": "hHcjCPQqlFo",
