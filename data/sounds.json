@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-26T21:13:52.724Z",
+  "generatedAt": "2026-12-27T21:42:04.036Z",
   "sounds": [
+    {
+      "videoId": "RiH8LIFRa80",
+      "slug": "RiH8LIFRa80",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】ボケた音",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】ボケた音"
+      },
+      "category": {
+        "key": "cat-e382b7e383",
+        "ja": "シチュエーション",
+        "en": "シチュエーション"
+      },
+      "url": "https://www.youtube.com/watch?v=RiH8LIFRa80",
+      "thumbnail": "https://i.ytimg.com/vi/RiH8LIFRa80/hqdefault.jpg",
+      "publishedAt": "2026-12-27T09:00:34Z"
+    },
     {
       "videoId": "5KNTehj6C7Y",
       "slug": "5KNTehj6C7Y",
