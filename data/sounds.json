@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-27T21:42:04.036Z",
+  "generatedAt": "2026-12-29T01:22:17.523Z",
   "sounds": [
+    {
+      "videoId": "7gqq2fwAXFs",
+      "slug": "7gqq2fwAXFs",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】関節が鳴る音",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】関節が鳴る音"
+      },
+      "category": {
+        "key": "cat-e4babae381",
+        "ja": "人の動作",
+        "en": "人の動作"
+      },
+      "url": "https://www.youtube.com/watch?v=7gqq2fwAXFs",
+      "thumbnail": "https://i.ytimg.com/vi/7gqq2fwAXFs/hqdefault.jpg",
+      "publishedAt": "2026-12-28T09:00:02Z"
+    },
     {
       "videoId": "RiH8LIFRa80",
       "slug": "RiH8LIFRa80",
