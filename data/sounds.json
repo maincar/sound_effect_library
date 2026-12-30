@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-29T22:56:48.305Z",
+  "generatedAt": "2026-12-30T23:35:46.489Z",
   "sounds": [
+    {
+      "videoId": "vDTsmWWaGBM",
+      "slug": "vDTsmWWaGBM",
+      "title": {
+        "ja": "【商用利用可能/フリー素材/著作権フリー/効果音】ドロー2",
+        "en": "【商用利用可能/フリー素材/著作権フリー/効果音】ドロー2"
+      },
+      "category": {
+        "key": "cat-e382b2e383",
+        "ja": "ゲーム",
+        "en": "ゲーム"
+      },
+      "url": "https://www.youtube.com/watch?v=vDTsmWWaGBM",
+      "thumbnail": "https://i.ytimg.com/vi/vDTsmWWaGBM/hqdefault.jpg",
+      "publishedAt": "2026-12-30T09:00:04Z"
+    },
     {
       "videoId": "S5OmEzkAKxE",
       "slug": "S5OmEzkAKxE",
